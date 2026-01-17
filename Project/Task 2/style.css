@@ -1,0 +1,72 @@
+.container{
+    width: 1000px;
+    height: 700px;
+    text-align: center;
+    color: white;
+    background-color: black;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: xx-large;
+
+}
+.row1{
+    width: 1000px;
+    height: 100px;
+    background-color: hotpink;
+}
+.row2{
+    width: 1000px;
+    height: 200px;
+    background-color: red;
+    
+}
+.r2col{
+    width: 300px;
+    height: 200px;
+    background-color: yellow;
+    float: left;
+    
+}
+.r2col2{
+    width: 400px;
+    height: 200px;
+    background-color: green;
+    float: left;
+}
+.r2col21{
+    width: 400px;
+    height: 100px;
+}
+.row3{
+    width: 1000px;
+    height: 200px;
+    background-color: blue;
+}
+.r3col1{
+    width: 700px;
+    height: 200px;
+    background-color: purple;
+    float: left;
+}
+.r3col2{
+    width: 300px;
+    height: 200px;
+    background-color: red;
+    float: left;
+}
+.row4{
+    width: 1000px;
+    height: 200px;
+    background-color: orange;
+}
+.r4col1{
+    width: 300px;
+    height: 200px;
+    background-color: brown;
+    float: left;
+}
+.r4col2{
+    width: 700px;
+    height: 200px;
+    background-color: gray;
+    float: left;
+}

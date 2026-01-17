@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Document</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        .container {
+            width: 200px;
+            height: 50px;
+            /* border: 2px solid black; */
+            text-align: center;
+            padding-top: 10px;
+            color: white;
+            background-color: red;
+            font-weight: 1000;
+            font-size: 20px;
+            /* margin: 50px auto; */
+            transition: 0.3s;
+            box-shadow: blue;
+            /* margin: 100px auto; */
+            /* display: flex;
+            justify-content: flex-end; */
+            margin: auto;
+            border-radius: 10px;
+            /* position: relative; */
+            animation-duration: 1s;
+            animation-name: demo;
+            animation-iteration-count: infinite;
+        } 
+        .container:hover {
+            transform: scale(1.6);
+            /* position: absolute; */
+        } 
+         @keyframes demo {
+    from {
+        transform: scale(2);
+    }
+    to {
+        transform: scale(1.2);
+    }}
+    </style>
+</head>
+<body>
+    <div class="container">
+        click now
+    </div>
+        
+</body>
+</html>

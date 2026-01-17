@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // 1st question
+        function traffic(color) {
+            if (color == "red") {
+                console.log("You have to stop...");
+            } else if (color == "green") {
+                console.log("you can go...");
+            } else if (color == yellow) {
+                console.log("you have to wait..");
+            } else {
+                console.log("invalid color");
+            }
+        }
+
+        traffic("red");
+
+        //2nd question
+        function largest(array) {
+            var large = array[0];
+            for (let i = 1; i < array.length; i++) {
+                if (array[i] > large) {
+                    large = array[i]
+                }
+            }
+            console.log(large);
+        }
+
+        largest([10, 20, 30, 100, 50]);
+
+        //3rd question
+        function quadrant(x, y) {
+            if (x > 0 && y > 0) {
+                return "I quadrant"
+            } else if (x < 0 && y > 0) {
+                return "II quadrant";
+            } else if (x < 0 && y < 0) {
+                return "III quadrant";
+            } else if (x > 0 && y < 0) {
+                return "IV quadrant";
+            } else if (x == 0 && y == 0) {
+                return "Main Origin";
+            } else if (x == 0 && y != 0) {
+                return "Y-axis";
+            } else if (x != 0 && y == 0) {
+                return "X-axis";
+            } else {
+                return "Invalid input";
+            }
+        }
+
+        console.log(quadrant(2, -5));
+
+
+
+        //4th question
+        function middleArray(array) {
+            var mid;
+            var len = array.length;
+            if (len % 2 == 0) {
+                mid = (len / 2) - 1;
+                var mid1 = (len / 2);
+                console.log(array[mid], array[mid1]);
+            } else {
+                mid = Math.floor(len / 2);
+                console.log(array[mid]);
+            }
+        }
+
+        middleArray([10, 20, 30, 40, 50]);
+        // middleArray([10, 20, 30, 40]);
+
+        //5th question
+        function status(time) {
+            var result;
+            if (time >= 5 && time < 12) {
+                result = "Morning";
+            } else if (time >= 12 && time < 17) {
+                result = "Afternoon";
+            } else if (time >= 17 && time < 21) {
+                result = "Evening";
+            } else if ((time >= 21 && time <= 24) || (time >= 0 && time < 5)) {
+                result = "Night";
+            }
+            console.log(result);
+        }
+
+        status(23);
+
+        //6th question
+        function calculate(num1, num2, sign) {
+            if (sign === "+") {
+                return num1 + num2;
+            } else if (sign === "-") {
+                return num1 - num2;
+            } else if (sign === "*") {
+                return num1 * num2;
+            } else if (sign === "/") {
+                if (num2 !== 0) {
+                    return num1 / num2;
+                } else {
+                    return "Division by zero is not allowed";
+                }
+            } else {
+                return "Invalid operator";
+            }
+        }
+
+        console.log(calculate(4, 2, "+"));
+
+        //7th question
+        function counting(array, num) {
+            var count = 0;
+            for (var i = 0; i < array.length; i++) {
+                if (array[i] == num) {
+                    count = count + 1;
+                }
+            }
+            console.log(count);
+        }
+
+        counting([10, 20, 10, 30, 10, 40], 10);
+
+        //8th question
+        function merge(arr1, arr2) {
+            var newarr = [];
+            for (let i = 0; i < arr1.length; i++) {
+                newarr.push(arr1[i]);
+            }
+            for (let i = 0; i < arr2.length; i++) {
+                newarr.push(arr2[i]);
+            }
+            console.log(newarr);
+        }
+
+        merge([1, 2, 3], [4, 5])
+
+        //9th question
+        function remove(arr, num) {
+            var newarray = [];
+            for (let i = 0; i < arr.length; i++) {
+                if (arr[i] == num) {
+                    continue;
+                } else {
+                    newarray.push(arr[i])
+                }
+            }
+            console.log(newarray);
+        }
+
+        remove([10, 20, 30, 40, 25, 50], 25);
+
+        //10th question
+        function reverse(arr) {
+            return arr.reverse();
+        }
+
+        console.log(reverse([100, 200, 300, 400]));
+
+        //11th question
+        function positive(array) {
+            var newarray = [];
+            for (let i = 0; i < array.length; i++) {
+                if (array[i] > 0) {
+                    newarray.push(array[i]);
+                }
+            }
+            console.log(newarray);
+        }
+
+        positive([1, 3, -2, 5, -4]);
+
+        //12 question
+        function even(array1) {
+            var newarray = [];
+            for (let i = 0; i < array1.length; i++) {
+                if (array1[i] % 2 == 0) {
+                    newarray.push(array1[i]);
+                }
+            }
+            console.log(newarray);
+        }
+
+        even([1, 2, 3, 4, 6, 5, 7, 8]);
+
+        //13 question
+        function table(number) {
+            for (let i = 1; i <= 10; i++){
+                console.log(`${number} * ${i} = ${number * i}`);
+            }
+        }
+
+        table(5);
+    </script>
+</body>
+
+</html>

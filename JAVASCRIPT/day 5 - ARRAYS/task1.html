@@ -1,0 +1,23 @@
+<script>
+    //arrays are equal or not
+    var arr = [1, 2, 3];
+    var arr2 = [1, 2, 3];
+    var isequal = true;
+
+    if (arr.length !== arr2.length) {
+        isequal = false;
+    } else {
+        for (var i = 0; i < arr.length; i++) {
+            if(arr[i] !== arr2[i]){
+                isequal = false;
+                break;
+            }
+        }
+    }
+
+    if(isequal){
+        console.log("arrays are equal")
+    } else {
+        console.log("arrays are not equal")
+    }
+</script>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .container{
+            width: 200px;
+            height: 300px;
+            margin: 50px auto;
+            border: 2px solid black;
+            overflow: hidden;
+            position: relative;
+            
+        }
+        .container p{
+            width: 200px;
+            height: 150px;
+            background-color: white;
+            color: black;
+            text-align: center;
+            position: absolute;
+            top: -150px;
+            left: 0;
+            transition: 2s;
+        }
+        .container:hover p{
+            top: 0;
+            left: 0;
+        }
+        
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <img src="https://picsum.photos/200/300?random=1" />
+      <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Neque, tempora. Eligendi est vero mollitia repellendus aperiam totam voluptatibus natus repudiandae obcaecati commodi! Reiciendis soluta pariatur omnis saepe</p>
+    </div>
+  </body>
+</html>

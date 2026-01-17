@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        var units = 260;
+        var bill = 0;
+        if (units <= 100) {
+            bill = units * 3;
+        } else if (units <= 300) {
+            bill = (100 * 3) + ((units - 100) * 5);
+        } else {
+            bill = (100 * 3) + (200 * 5) + ((units - 300) * 10);
+        }
+
+        //fixed subcharge
+        bill = bill + 50;
+
+        console.log("units consumed:", units);
+        console.log("total electricity bill: ", bill);        
+    </script>
+</body>
+
+</html>

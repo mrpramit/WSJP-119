@@ -1,0 +1,100 @@
+<script>
+
+    //1st
+    let students = [
+        {
+            name: "Pramit",
+            age: 23,
+            gender: "M",
+            city: "Jaipur"
+        },
+        {
+            name: "Lakshita",
+            age: 20,
+            gender: "F",
+            city: "Delhi"
+        },
+        {
+            name: "Additya",
+            age: 19,
+            gender: "M",
+            city: "Jaipur"
+        },
+        {
+            name: "Pankaj",
+            age: 20,
+            gender: "M",
+            city: "Jaipur"
+        }
+    ];
+    for (let i = 0; i < students.length; i++) {
+        console.log(students[i].name);
+    }
+
+    //2
+    let employees = [
+        {
+            name: "Mahesh", salary: 60000
+        },
+        {
+            name: "Aman", salary: 45000
+        },
+        {
+            name: "Ravi", salary: 52000
+        },
+
+    ];
+    for (let i = 0; i < employees.length; i++) {
+        if (employees[i].salary > 50000) {
+            console.log(employees[i]);
+        }
+    }
+
+    //3rd
+    let products = [
+        {
+            id: 1, name: "Laptop", price: 50000
+        },
+        {
+            id: 2, name: "Phone", price: 20000
+        },
+        {
+            id: 3, name: "Mouse", price: 500
+        },
+    ];
+    let lowest = products[0];
+    for (let i = 1; i < products.length; i++) {
+        if (products[i].price < lowest.price) {
+            lowest = products[i];
+        }
+    }
+    console.log(lowest);
+
+    //5th
+    let books = [
+
+        { title: "JS Basics", author: "John", available: true },
+
+        { title: "React Guide", author: "Jane", available: false },
+
+        { title: "Node Mastery", author: "Virendra", available: true }
+    ];
+    for (let i = 0; i < books.length; i++) {
+        if (books[i].available == true) {
+            console.log(books[i])
+        }
+    }
+
+    //6th
+    let players = [{ name: "Sachin", score: 95 },
+    { name: "Virat", score: 120 },
+    { name: "Rohit", score: 85 }
+    ];
+    let topone = players[0]
+    for (let i = 1; i < players.length; i++) {
+        if (topone.score > players[i].score) {
+            topone = players[i];
+        }
+    }
+    console.log(topone);
+</script>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+    <title>Document</title>
+    <style>
+        *{padding: 0;
+            margin: 0;
+            box-sizing: border-box;}
+            .container {
+                width: 1000px;
+                height: 500px;
+                border: 2px solid black;
+                background-color: skyblue;
+                position: relative;
+                /* overflow: hidden; */
+                display: flex;
+                margin: auto;
+                
+            }
+            .bubble-img {
+               
+                border: 2px solid black;
+                animation: demo 3s infinite;
+                transition-timing-function: linear;
+                border-radius: 50%;
+                position: absolute;
+                right: -50px; 
+            }
+            .bubble-img:nth-child(1){
+                top: 20%;
+                animation-duration: 4s;
+                width: 70px;
+                height: 70px;
+              
+            }
+            .bubble-img:nth-child(2){
+                top: 40%;
+                animation-duration: 3s;
+                width: 50px;
+                height: 50px;
+            }
+            .bubble-img:nth-child(3){
+                top: 60%;
+                animation-duration: 2s;
+                width: 80px;
+                height: 80px;
+            }
+            .bubble-img:nth-child(4){
+                top: 80%;
+                animation-duration: 5s;
+                width: 40px;
+                height: 40px;
+            }
+            @keyframes demo {
+                from {
+                    opacity: 0.5;
+                    transform: translateX(0px);
+                }
+            
+            to {
+                opacity: 0;
+                transform: translateX(-1000px);
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+          <div class="bubble-img"></div>
+          <div class="bubble-img"></div>
+          <div class="bubble-img"></div>
+          <div class="bubble-img"></div>  
+    </div>
+    
+</body>
+</html>

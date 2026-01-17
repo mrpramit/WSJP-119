@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var age = Number(prompt("enter age"));
+        var membership = Boolean(prompt("enter membership......"));
+        // if (age>=18){
+        //     if(membership == true){
+        //         console.log("admitted to the club");
+        //     }else{
+        //         console.log("you need membership");
+        //     }
+        // }else{
+        //     console.log("too young to enter");
+        // }
+
+
+        //toLowerCase property is used to lowerize the word....
+        if(age>=18 && membership==true){
+            console.log("admitted to the club");
+        } else if(age>=18 && membership ==false){
+            console.log("you need membership");
+        }else{
+            console.log("too young to enter");
+        }
+    </script>
+</body>
+</html>

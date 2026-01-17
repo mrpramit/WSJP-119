@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        var p = 1000;
+        var r = 10;
+        var timeMonth = 6;
+        var timeYear = timeMonth / 12;
+        var SI = (p * r * timeYear) / 100;
+        if (timeYear < 1) {
+            var discount = (SI * 5) / 100;
+            SI = SI - discount;
+        }
+        console.log(p+SI);
+    </script>
+</body>
+
+</html>

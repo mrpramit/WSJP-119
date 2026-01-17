@@ -1,0 +1,16 @@
+<script>
+    var arr = [100,200,300,400,500];
+    var removeindex = Number(prompt("remove which index"));
+    var newarr = [];
+
+    if(arr.length-1<removeindex){
+        console.log("invalid index number");
+    } else {
+        for(var i =0;i<arr.length;i++){
+            if(i != removeindex){
+                newarr.push(arr[i])
+            }
+        }
+        console.log(newarr);
+    }
+</script>

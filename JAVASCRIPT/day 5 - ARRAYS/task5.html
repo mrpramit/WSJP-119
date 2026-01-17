@@ -1,0 +1,16 @@
+<script>
+    var arr = [10,20,30,40,50];
+    var findindex = Number(prompt("enter the element..."));
+    var found = false;
+
+    for(var i = 0; i<arr.length;i++){
+        if(arr[i] == findindex){
+            console.log("found the element at ",i);
+            found = true;
+            break;
+        }
+    }
+    if(!found){
+        console.log("element not found");
+    }
+</script>

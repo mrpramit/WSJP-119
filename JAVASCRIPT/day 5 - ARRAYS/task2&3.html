@@ -1,0 +1,23 @@
+<script>
+    var num = [11, 24, 25, 45, 44, 100];
+
+        //largest number
+        console.log("largest number = ");
+        var largenum = num[0];
+        for (var i = 1; i <= num.length; i++) {
+            if (num[i] > largenum) {
+                largenum = num[i]
+            }
+        }
+        console.log(largenum);
+
+        //small number
+        console.log("small number = ");
+        var smallnum = num[0];
+        for (var i = 1; i <= num.length; i++) {
+            if (num[i] < smallnum) {
+                smallnum = num[i]
+            }
+        }
+        console.log(smallnum);
+</script>
